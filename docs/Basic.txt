@@ -1,0 +1,8 @@
+'mkdir foldername' for creating folder,
+'touch filename' for creating a file,
+'echo text > file name' is for writing into the file,
+'cat file name' is for viewing the content inside the file,
+'cp filename newfilename' is for copy one file contents into newfile,
+'rm ir foldername' is for removing the folder,
+'rm filename' is for removing the file,
+'sudo apt install package' is for installing softwares.
